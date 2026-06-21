@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style2.css">
+<body>
+     <form action="index.html" method="get">
+      <h1>Login</h1>
+      <label for="username">Username:</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Enter your name"
+        required
+      />
+      <label for="password">Password:</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter your password"
+        required
+      />
+      <p><a href="forgetpassword.html">Forget password</a></p>
+      <button type="submit">Login</button>
+      <br />
+      <button
+        type="button"
+        onclick="window.open('https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Faccounts.google.com%2F&dsh=S857423433%3A1765094855051193&flowEntry=ServiceLogin&flowName=GlifWebSignIn&followup=https%3A%2F%2Faccounts.google.com%2F&ifkv=Ac2yZaVkiM7o3WUBMVvFnSj6jRN-c2DjPh6NuEkMaYsVBllyIM-E0bZ0NqolM7cAF03wHBTiV7sm','_self')"
+        id="signup">
+        Login with Google
+      </button>
+    </form>
+</body>
+</html>
